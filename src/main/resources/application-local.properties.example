@@ -1,0 +1,4 @@
+# Copy to application-local.properties (ignored by git) or export DB_URL, DB_USERNAME, DB_PASSWORD.
+spring.datasource.url=jdbc:postgresql://localhost:5432/campus_equipment_lending
+spring.datasource.username=campus_lending_user
+spring.datasource.password=CHANGE_ME
